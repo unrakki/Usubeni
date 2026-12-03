@@ -16,7 +16,7 @@
     "@usubeni/shared": "workspace:*",
     "better-auth": "1.7.29",
     "elysia": "1.4.30",
-    "i18next": "26.4.2",
+    "i18next": "26.7.2",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-i18next": "17.0.15"
