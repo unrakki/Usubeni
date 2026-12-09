@@ -14,7 +14,7 @@ Validation uses TypeBox (`t` from Elysia).
 
 ## Prerequisites
 
-- [Bun](https://bun.sh) 1.4.2
+- [Bun](https://bun.sh) 1.4.5
 - Docker (for Redis)
 
 ## Setup
